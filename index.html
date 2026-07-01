@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Little Meadow Homestead</title>
+
+  <style>
+    :root {
+      --sage: #7f9b7a;
+      --deep-green: #3f5f3f;
+      --cream: #fffaf0;
+      --egg: #f6ead7;
+      --brown: #6d4f3a;
+      --gold: #d8b15f;
+      --text: #2f352b;
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--text);
+      background:
+        linear-gradient(rgba(255, 250, 240, 0.92), rgba(255, 250, 240, 0.92)),
+        radial-gradient(circle at top left, #dfead8, transparent 32%),
+        radial-gradient(circle at bottom right, #f2dfbd, transparent 36%),
+        var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .page {
+      width: 100%;
+      max-width: 980px;
+      text-align: center;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.88);
+      border: 1px solid #eadcc8;
+      border-radius: 32px;
+      padding: 46px 28px;
+      box-shadow: 0 18px 45px rgba(74, 59, 38, 0.14);
+    }
+
+    .logo-circle {
+      width: 132px;
+      height: 132px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: var(--egg);
+      border: 3px solid var(--sage);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--deep-green);
+      font-size: 3rem;
+      box-shadow: 0 8px 20px rgba(63, 95, 63, 0.14);
+    }
+
+    .badge {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 18px;
+      border-radius: 999px;
+      background: var(--deep-green);
+      color: white;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--deep-green);
+      font-size: clamp(2.7rem, 7vw, 5.4rem);
+      line-height: 0.95;
+      font-weight: 700;
+    }
+
+    .tagline {
+      margin: 20px auto 0;
+      max-width: 680px;
+      color: var(--brown);
+      font-size: clamp(1.05rem, 2.5vw, 1.45rem);
+      line-height: 1.55;
+    }
+
+    .divider {
+      width: 130px;
+      height: 3px;
+      background: var(--gold);
+      margin: 32px auto;
+      border-radius: 999px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin: 0 auto;
+      max-width: 760px;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .feature {
+      background: var(--cream);
+      border: 1px solid #eadcc8;
+      border-radius: 20px;
+      padding: 18px 12px;
+      color: var(--deep-green);
+      font-weight: 700;
+      min-height: 110px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      transition: 0.18s ease;
+    }
+
+    .feature:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 18px rgba(74, 59, 38, 0.12);
+    }
+
+    .icon {
+      display: block;
+      font-size: 2.1rem;
+      margin-bottom: 8px;
+    }
+
+    .coming {
+      margin: 34px 0 8px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--deep-green);
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .follow {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--brown);
+      font-size: 0.98rem;
+    }
+
+    .follow a {
+      color: var(--deep-green);
+      font-weight: 800;
+      text-decoration: none;
+      border-bottom: 2px solid rgba(216, 177, 95, 0.55);
+    }
+
+    .follow a:hover {
+      border-bottom-color: var(--deep-green);
+    }
+
+    footer {
+      margin-top: 26px;
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 0.78rem;
+      color: rgba(47, 53, 43, 0.62);
+    }
+
+    @media (max-width: 760px) {
+      .card {
+        padding: 38px 20px;
+      }
+
+      .features {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .logo-circle {
+        width: 112px;
+        height: 112px;
+        font-size: 2.5rem;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      h1 {
+        font-size: 2.8rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="page">
+    <section class="card">
+      <div class="logo-circle" aria-label="Little Meadow Homestead icon">
+        🐓
+      </div>
+
+      <div class="badge">Coming Soon</div>
+
+      <h1>Little Meadow<br>Homestead</h1>
+
+      <p class="tagline">
+        A one-acre cozy homestead in North Carolina rooted in love and slow living —
+        sharing fresh eggs, sourdough, garden harvests, home-baked goods, and little moments from the meadow.
+      </p>
+
+      <div class="divider"></div>
+
+      <section class="features" aria-label="Little Meadow Homestead features">
+        <div class="feature">
+          <span class="icon">🥚</span>
+          Fresh Eggs
+        </div>
+
+        <div class="feature">
+          <span class="icon">🥖</span>
+          Bakery
+        </div>
+
+        <div class="feature">
+          <span class="icon">🌱</span>
+          Garden
+        </div>
+
+        <div class="feature">
+          <span class="icon">🐓</span>
+          Homestead Life
+        </div>
+      </section>
+
+      <p class="coming">Website launching soon</p>
+
+      <p class="follow">
+        Follow along on Instagram:
+        <a href="https://www.instagram.com/littlemeadowhomestead/" target="_blank" rel="noopener">
+          @littlemeadowhomestead
+        </a>
+      </p>
+
+      <footer>
+        Copyright © 2026 Little Meadow Homestead
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
